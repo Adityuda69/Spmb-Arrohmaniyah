@@ -1,0 +1,130 @@
+.footer {
+    background: white;
+    padding: 50px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 60px;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.logo {
+    width: 160px;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-section h3 {
+    font-size: 22px;
+    color: #2d7a3e;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    align-items: flex-start;
+}
+
+.contact-item i {
+    font-size: 18px;
+    color: #2d7a3e;
+    width: 20px;
+    margin-top: 2px;
+}
+
+.contact-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.contact-item a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.contact-item a:hover {
+    color: #2d7a3e;
+}
+
+.bold {
+    font-weight: bold;
+    color: #333;
+}
+
+.social-media {
+    margin-top: 20px;
+}
+
+.social-media p {
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2d7a3e;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #2d7a3e;
+    color: white;
+}
+
+.footer-bottom {
+    background: #2d7a3e;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        grid-template-columns: 1fr;
+        padding: 40px 30px;
+        gap: 40px;
+    }
+}
